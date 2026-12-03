@@ -1,0 +1,4 @@
+# Raw RCXS respondent-level files must never be committed (RDM licence: weighted figures only)
+*.csv
+*.xlsx
+__pycache__/
